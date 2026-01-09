@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-attachment: fixed;
+          
+            background-image: url("https://media.istockphoto.com/id/513811574/photo/accounting-accountant-financial-papers-analysis-charts.jpg?s=612x612&w=0&k=20&c=1giGHm8S2dIlO4z8GNd7g0IbBSKSyyeoRlD9KCmCt8Y=");
+            background-repeat: no-repeat;
+            background-size: cover;
+            
+                }
+                
+        .con{
+            border: 2px solid black;
+            height: 400px;
+            width: 400px;
+            margin: auto;
+            display: flex; 
+            justify-content: center;
+            align-items:center ;
+            background-color: orange;
+        }
+       
+        .btn{
+            align-items: center;
+            height: 50px; 
+            /* position: relative; */
+            width: 50px;
+           /* justify-content: center; */
+            background-color: black;
+            padding: 2px;
+            color: white;
+             margin: 2px 3px;
+             font-weight: bolder; 
+             font-size: larger;
+             /* display: flex; */
+            border: 2px solid black; 
+            border-radius: 360px;
+            justify-content: last baseline;
+            cursor: pointer;
+            /* box-shadow: 10px 10px  darkblue; */
+        }
+        .row{
+            /* align-items: center; */
+            /* height: 50px;  */
+            /* position: relative; */
+            /* width: 50px; */
+           
+            /* background-color: black; */
+            padding: 2px;
+            /* color: white; */
+             margin: 8px 8px;
+             display: flex;
+             flex-direction: column;
+            /* border: 2px solid black;  */
+        }
+        /* #r{
+            color: rgb(32, 32, 233);
+            font-weight: bolder;
+            font-size: larger;
+        } */
+        #s{
+            background-color: darkblue;
+            font-weight: bolder;
+            /* background-color: orange; */
+            /* color: darkblue; */
+            font-size: larger;
+        }
+        #s:hover{
+            background-color: red;
+            /* color: bla; */
+        }
+        .btn:hover{
+            background-color: lime;
+        }
+         /* .row input{
+            border: 2px solid black;
+            padding: 20px;
+
+        } */
+        .item {
+            border: 2px solid black;
+            /* padding: 20px; */
+/* margin: auto; */
+        }
+        h1{
+            text-align: center;
+            font-weight: bolder;
+            font-size: 50px;
+            text-decoration: underline;
+        }
+        .box{
+            border: 2px solid black;
+            height: 75px;
+            width: 400px;
+            margin: auto;
+            display: flex; 
+            justify-content: center;
+            align-items:center ;
+            color: white; 
+             background-color:black;
+        }
+        .box input{
+  width: 350px;
+  font-size: 20px;
+    margin: 0;
+    padding: 10px 0px;
+    border: 2px solid black;
+    /* background-color: black;
+    color: white; */
+    border-radius: 5px;
+}
+    </style>
+</head>
+<body>
+    <h1>CALCULATOR</h1>
+  <div class="box">  <input type="text" id="inputBox" placeholder="0" /></div>
+    <div class="con">
+        <!-- <div class="item">
+              <input type="text" name="" id="">
+          </div> -->
+        <!-- <hr> -->
+        <div class="row">
+            <button class="btn" id="s">AC</button>
+            <button class="btn" id="s">M-</button>
+            <button class="btn" id="s">M+</button>
+            <button class="btn" id="s">-</button>
+        </div> 
+        
+        <div class="row">
+            <button class="btn">7</button>
+            <button class="btn">4</button>
+            <button class="btn">1</button>
+            <button class="btn" id="s" >+</button>
+        </div> 
+        <div class="row">
+            <button class="btn">8</button>
+            <button class="btn">5</button>
+            <button class="btn">2</button>
+            <button class="btn" id="s">/</button>
+        </div> 
+        <div class="row">
+        <button class="btn">9</button>
+        <button class="btn">6</button>
+        <button class="btn">3</button>
+        <button class="btn" id="s">*</button>
+        
+        </div>
+<div class="row">
+    <button class="btn">%</button>
+    <button class="btn">0</button>
+    <button class="btn" style="font-weight: bolder; font-size: larger;">.</button>
+    <button class="btn" id="s">=</button>
+</div> 
+
+ </div>
+ <script src="calculator.js"></script>
+</body>
+</html>
